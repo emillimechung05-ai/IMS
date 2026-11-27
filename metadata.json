@@ -1,0 +1,8 @@
+{
+  "name": "IMSGROCERY APP",
+  "description": "An Integrated Grocery Inventory Management System for tracking stock levels, incoming and outgoing grocery shipments, suppliers, expiration alerts, and inventory reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
